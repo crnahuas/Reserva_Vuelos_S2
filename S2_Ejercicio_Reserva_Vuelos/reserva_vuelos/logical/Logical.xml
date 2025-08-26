@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<LogicalDesign class="oracle.dbtools.crest.model.design.logical.LogicalDesign" name="Logical" id="85863523-98B5-8A8F-4A6F-A1E0986DF1D6" mainViewID="79707F7D-7BCE-A027-1B48-03F36216EE50">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:32:15 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+</LogicalDesign>

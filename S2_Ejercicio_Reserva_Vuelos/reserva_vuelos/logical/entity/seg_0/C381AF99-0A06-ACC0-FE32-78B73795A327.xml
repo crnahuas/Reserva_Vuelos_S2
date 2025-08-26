@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="C381AF99-0A06-ACC0-FE32-78B73795A327" name="ADMINISTRATIVO">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 23:37:37 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="horas_extras" id="E2AFA750-C87B-B330-34AB-239926C6D56C">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 23:37:58 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>6 CHAR</dataTypeSize>
+<ownDataTypeParameters>6 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="afp" id="4D2806E0-09C6-1761-4DAF-134FAB909E93">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 23:38:11 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20 CHAR</dataTypeSize>
+<ownDataTypeParameters>20 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_empleado" id="C526B9CF-F4A0-F910-C3EB-5F04E7DC3494">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 23:45:15 UTC</createdTime>
+<generatorID>7EDD77AF-8171-6BC8-E656-C14D8514CF78</generatorID>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<referedAttribute>A35EDCE9-8327-F206-248C-6AFF4E4B2E0C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

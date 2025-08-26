@@ -1,0 +1,152 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="2FAC12CA-B868-43CA-C8FF-EC0DCF9E55D0" name="VUELO">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:42:53 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_vuelo" id="51F29A65-94B2-60F6-9278-D026FF978620">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:43:01 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 CHAR</dataTypeSize>
+<ownDataTypeParameters>50 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero_vuelo" id="4BA4DFDE-6A2A-232E-F23E-2060F72B900C">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:47:00 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>12 CHAR</dataTypeSize>
+<ownDataTypeParameters>12 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_despegue" id="A6230781-F040-8402-DE7A-6D4335C33E71">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:47:26 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha_llegada" id="F8113661-8CD7-7185-8CB4-8AE2263E4849">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:47:31 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora_salida" id="057F31E6-B64A-5971-F388-2C99CD10FFE8">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:48:33 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>5 CHAR</dataTypeSize>
+<ownDataTypeParameters>5 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ciudad_origen" id="3DD3864E-0982-4382-3BEE-BA38462EC388">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:49:09 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ciudad_destino" id="2201B790-BB10-2498-98DF-94EC3E6C3E41">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:49:55 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>80 CHAR</dataTypeSize>
+<ownDataTypeParameters>80 CHAR,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_matricula" id="6C3DFB43-3340-80AC-244D-D85E061464D6">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 23:39:58 UTC</createdTime>
+<generatorID>4BCAA0D4-4051-FB57-9652-52BBA145D118</generatorID>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<referedAttribute>D37FAB6B-E01C-E8CA-C9CB-20BDFA996496</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_empleado" id="0EE3F5A7-DCEA-22F1-14F2-865E084DDA1E">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 23:46:39 UTC</createdTime>
+<generatorID>19A7A1E3-582B-4570-00DB-A0AF8EF6FD9D</generatorID>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<referedAttribute>A35EDCE9-8327-F206-248C-6AFF4E4B2E0C</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15 CHAR</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="DE56ECD2-D0C5-C66B-48A7-CF16CEB3C9B5" name="VUELO PK">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:49:48 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<engineerTo>
+<item key="17B7DDCF-7D4D-92E1-AF25-A43045AD88E2" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>51F29A65-94B2-60F6-9278-D026FF978620</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

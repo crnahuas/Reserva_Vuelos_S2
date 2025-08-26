@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="reserva_vuelos" id="8E3A6F70-9871-8C14-70F0-5B09E5F5ACEC" version="3.5">
+<createdBy>Cristian</createdBy>
+<createdTime>2025-08-25 22:32:15 UTC</createdTime>
+<ownerDesignName>reserva_vuelos</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>8E3A6F70-9871-8C14-70F0-5B09E5F5ACEC</designId>
+</OSDM_Design>
